@@ -13,7 +13,7 @@ Python solution for a Kaggle community competition: clean 20,500 messy retail or
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/superstore-data-detectives.git
+git clone https://github.com/Hardik-rajput07/superstore-data-detectives.git
 cd superstore-data-detectives
 pip install -r requirements.txt
 ```
